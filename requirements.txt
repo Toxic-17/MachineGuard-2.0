@@ -1,0 +1,26 @@
+
+# Data Analysis and Machine Learning
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+joblib
+ucimlrepo
+
+# Dashboard and Notebooks
+streamlit
+jupyter
+
+# Data Engineering
+pyspark
+kafka-python
+SQLAlchemy
+PyMySQL
+pyarrow
+
+# Configuration
+python-dotenv
+
+# Testing
+pytest
